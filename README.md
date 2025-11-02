@@ -7,6 +7,10 @@ AIApp BaaS 인증 시스템 MCP 서버
 `@mbaas/baas-mcp`는 AIApp BaaS 인증 시스템과의 연동을 위한 표준 입출력 기반 MCP(Model Context Protocol) 서버입니다.
 이 서버는 LLM(대형 언어 모델)이 AIApp BaaS 공식 문서에서 키워드 기반으로 관련 정보를 탐색하고, 프레임워크별 클라이언트 코드를 자동 생성할 수 있도록 다양한 MCP 도구를 제공합니다.
 
+<a href="https://glama.ai/mcp/servers/@mbaas-inc/BaaS-MCP">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@mbaas-inc/BaaS-MCP/badge" alt="BaaS-MCP MCP server" />
+</a>
+
 [AIApp BaaS 개발자센터](https://docs.aiapp.link)
 
 [BaaS 인증 API 가이드](https://docs.aiapp.link/api/auth)
